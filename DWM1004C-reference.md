@@ -1,0 +1,1 @@
+The DWM chip is a multi-chip PCB. Containing an UWB modem, stm32-L0 uC and accelerometer IC.
