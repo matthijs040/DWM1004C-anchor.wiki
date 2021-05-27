@@ -73,3 +73,7 @@ The pull down of SPI-Clock-Select makes the DWM start listening for SPI headers.
 The only operation done by the SPI server device is a pulldown of the SPI-CS pin and 'transmission of a zero initialized byte'. Which can be done by a pulldown of the MOSI line.
 
 ## Configuration:
+
+By default (just enabling the periphrials and their requisite clocks) The frequency value returned by the openCM API was 2097000, or 2.097 MHz. This might contain an upper or lower bound of error of the clock-rate as it is not quite a clean value.
+
+By default (without re-routing clock signals for periphrials through software) this system clock is used for both SPI and I2c.
